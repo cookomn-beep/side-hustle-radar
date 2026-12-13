@@ -1,0 +1,1 @@
+{"url": "https://hacker-news.firebaseio.com/v0/item/50874601.json", "params": null, "json": {"by": "boblopez", "descendants": 0, "id": 50874601, "kids": [50874602], "score": 2, "time": 1797156763, "title": "Show HN: OpenNN \u2013 a C++ neural network library benchmarked against PyTorch", "type": "story", "url": "https://github.com/Artelnics/opennn"}}
