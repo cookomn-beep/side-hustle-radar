@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+runs/
+demo/frames/
+demo/session.json
+demo/*.log
